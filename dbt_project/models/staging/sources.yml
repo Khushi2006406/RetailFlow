@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: retail_raw
+    schema: warehouse
+    tables:
+      - name: retail_sales
+        columns:
+          - name: order_id
+            tests:
+              - not_null
+              - unique

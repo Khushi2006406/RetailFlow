@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+airflow/airflow.db
+airflow/airflow.cfg
+airflow/airflow-webserver.pid
+airflow/standalone_admin_password.txt
+airflow/logs/
+airflow/webserver_config.py
+
+dbt_project/profiles.yml
+dbt_project/.user.yml
+dbt_project/target/
+dbt_project/logs/
